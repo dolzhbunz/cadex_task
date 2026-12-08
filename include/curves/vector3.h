@@ -7,5 +7,4 @@ struct Vector3 {
     double y;
     double z;
 };
-
 }

@@ -2,7 +2,6 @@
 #include <memory>
 #include <random>
 #include <vector>
-
 #include "curves/algorithms.h"
 #include "curves/circle.h"
 #include "curves/curve.h"
@@ -10,7 +9,6 @@
 #include "curves/helix.h"
 
 using namespace curves;
-
 static const double PI = 3.14159265358979323846;
 
 int main() {
@@ -33,7 +31,6 @@ int main() {
             allCurves.push_back(std::make_shared<Helix>(r, step));
         }
     }
-
     double t = PI / 4;
     for (size_t i = 0; i < allCurves.size(); ++i) {
         Vector3 p = allCurves[i]->point(t);
@@ -58,6 +55,5 @@ int main() {
         std::cout << circles[i]->radius() << "\n";
     }
     std::cout << "Sum of radii: " << totalRadius(circles) << "\n";
-
     return 0;
 }
